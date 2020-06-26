@@ -18,6 +18,11 @@ Type:           String <br/>
 Default:        "Add text" <br/>
 Description:    The string for the text box content <br/>
 
+Name:           showContent <br/>
+Type:           Boolean <br/>
+Default:        false <br/>
+Description:    Boolean controlling the hide/display of dropdown <br/>
+
 Name:           dropdownDisabled <br/>
 Type:           Boolean <br/>
 Default:        false <br/>

@@ -26,6 +26,11 @@ Required:       true <br/>
 Default:        ["Option 1", "Option 2", "Option 3"] <br/>
 Description:    The array container for the dropdown list text <br/>
 
+Name:           showList <br/>
+Type:           Boolean <br/>
+Default:        false <br/>
+Description:    Boolean controlling the hide/display of dropdown <br/>
+
 Name:           dropdownDisabled <br/>
 Type:           Boolean <br/>
 Default:        false <br/>
