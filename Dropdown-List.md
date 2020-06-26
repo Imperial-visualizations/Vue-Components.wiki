@@ -15,23 +15,23 @@ It is possible to disable the dropdown.
 Note: This component is in DropdownList.vue and builds on DropdownListElement.vue
 
 ### Props
-Name:           initialDropdownIndex
-Type:           Number
-Default:        0
-Description:    Setting the initial dropdown mode
+Name:           initialDropdownIndex <br/>
+Type:           Number <br/>
+Default:        0 <br/>
+Description:    Setting the initial dropdown mode <br/>
 
-Name:           dropdownItems
-Type:           Array
-Required:       true
-Default:        function () { return ["Option 1", "Option 2", "Option 3"] }
-Description:    The array container for the dropdown list text
+Name:           dropdownItems <br/>
+Type:           Array <br/>
+Required:       true <br/>
+Default:        ["Option 1", "Option 2", "Option 3"] <br/>
+Description:    The array container for the dropdown list text <br/>
 
-Name:           dropdownDisabled
-Type:           Boolean
-Default:        false
-Description:    Disable the dropdown button
+Name:           dropdownDisabled <br/>
+Type:           Boolean <br/>
+Default:        false <br/>
+Description:    Disable the dropdown button <br/>
 
 ### Events
-Name:           dropdownelementclicked
-Description:    Emitted when the dropdown button is clicked
-Value:          dropdownIndex
+Name:           dropdownelementclicked <br/>
+Description:    Emitted when the dropdown button is clicked <br/>
+Value:          dropdownIndex <br/>
