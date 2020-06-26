@@ -14,17 +14,17 @@ It is possible to disable the toggle.
 Note: This component is in ToggleBasic.vue
 
 ### Props
-Name:           initialMode
-Type:           Boolean
-Default:        true
-Description:    Setting the initial toggle boolean
+Name:           initialMode <br/>
+Type:           Boolean <br/>
+Default:        true <br/>
+Description:    Setting the initial toggle boolean <br/>
 
-Name:           toggleDisabled
-Type:           Boolean
-Default:        false
-Description:    Disable the input
+Name:           toggleDisabled <br/>
+Type:           Boolean <br/>
+Default:        false <br/>
+Description:    Disable the input <br/>
 
 ### Events
-Name:           toggleswitched
-Description:    Emitted when the toggle is clicked
-Value:          toggleMode
+Name:           toggleswitched <br/>
+Description:    Emitted when the toggle is clicked <br/>
+Value:          toggleMode <br/>
