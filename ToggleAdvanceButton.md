@@ -5,10 +5,10 @@ This file is created solely as a component for ToggleAdvance component
 ## API
 
 ### Props
-Name:           modeName
-Type:           String
-Description:    Setting the individual toggle mode name
+Name:           modeName <br/>
+Type:           String <br/>
+Description:    Setting the individual toggle mode name <br/>
 
-Name:           modeIndex
-Type:           Number
-Description:    Setting the individual toggle mode index
+Name:           modeIndex <br/>
+Type:           Number <br/>
+Description:    Setting the individual toggle mode index <br/>
