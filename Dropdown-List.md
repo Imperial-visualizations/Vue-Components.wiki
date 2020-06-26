@@ -1,4 +1,4 @@
-# Advance Toggle
+# Dropdown List
 
 The `iv-dropdown-list` is a button allows users to select a mode from a display/hide list of modes
 It is possible to disable the dropdown.
@@ -32,6 +32,10 @@ Default:        false <br/>
 Description:    Disable the dropdown button <br/>
 
 ### Events
-Name:           dropdownelementclicked <br/>
+Name:           dropdownlistbuttonclicked <br/>
 Description:    Emitted when the dropdown button is clicked <br/>
 Value:          dropdownIndex <br/>
+
+Name:           dropdownlistelementclicked <br/>
+Description:    Emitted when the list element is clicked <br/>
+Value:          click event <br/>
