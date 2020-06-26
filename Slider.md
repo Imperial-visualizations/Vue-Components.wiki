@@ -26,6 +26,12 @@ This is an interactive element that the developer should implement wherever they
 
 - On slider change, event "sliderChanged" is emmited with load "value",  which is the numerical value of the slider.
 
+### Data
+
+- `id: null` gives the unique id of the componant used to produce the ticks 
+- `value: this.init_val` gives the current value of the slider
+- `button_step: this.step` size of the button step added or decreased, initally set to the size of the slider step, not sure if changing this will every be useful for a viz
+- `tick_list: null` the list of ticks required to show the step size, each tick is an option in a dtalist associated with the HTML input (type = range) tag
 
 ## Examples
 ```vue
