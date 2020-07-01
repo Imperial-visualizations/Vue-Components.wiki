@@ -14,16 +14,16 @@ It is possible to disable the toggle.
 Note: This component is in ToggleAdvance.vue and builds on ToggleAdvanceButton.vue
 
 ### Props
-Name:           initialModeIndex <br/>
-Type:           Number <br/>
-Default:        0 <br/>
-Description:    Setting the initial toggle mode <br/>
-
 Name:           modes <br/>
 Type:           Array <br/>
 Required:       true <br/>
 Default:        ["Option 1", "Option 2", "Option 3"] <br/>
 Description:    The array container for the toggle modes text <br/>
+
+Name:           initialModeIndex <br/>
+Type:           Number <br/>
+Default:        0 <br/>
+Description:    Setting the initial toggle mode <br/>
 
 Name:           toggleDisabled <br/>
 Type:           Boolean <br/>
