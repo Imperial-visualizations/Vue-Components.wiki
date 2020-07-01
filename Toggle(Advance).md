@@ -1,6 +1,6 @@
 # Advance Toggle
 
-The `iv-toggle-basic` is a button that allows users to switch between multiple modes.
+The `iv-toggle-basic` is a button that allows users to switch between multiple modes. <br/>
 It is possible to disable the toggle.
 
 ## Usage
