@@ -1,7 +1,8 @@
 # Hover Text
 
-The `iv-hover-text` is a container that displays an additional container upon mouseover
-Both containers are slots for versatility.
+The `iv-hover-text` is a container that displays an additional container upon mouseover. <br/>
+The second container follows the cursor when the cursor is moving within the first container. (See below) <br/>
+Both containers are slots for versatility. 
 
 ## Usage
 
