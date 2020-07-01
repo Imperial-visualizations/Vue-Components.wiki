@@ -1,6 +1,6 @@
 # Dropdown List
 
-The `iv-dropdown-list` is a button allows users to select a mode from a display/hide list of modes
+The `iv-dropdown-list` is a button allows users to select a mode from a display/hide list of modes. <br/>
 It is possible to disable the dropdown.
 
 ## Usage
