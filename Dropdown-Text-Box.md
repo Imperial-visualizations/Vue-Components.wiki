@@ -1,6 +1,6 @@
 # Dropdown Text Box
 
-The `iv-dropdown-text-box` is a button allows users to display/hide a text box.
+The `iv-dropdown-text-box` is a button allows users to display/hide a text box. <br/>
 It is possible to disable the dropdown.
 
 ## Usage
