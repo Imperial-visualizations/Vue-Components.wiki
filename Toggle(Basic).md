@@ -1,6 +1,6 @@
 # Basic Toggle
 
-The `iv-toggle-basic` is a button that allows users to switch between two modes.
+The `iv-toggle-basic` is a button that allows users to switch between two modes. <br/>
 It is possible to disable the toggle.
 
 ## Usage
