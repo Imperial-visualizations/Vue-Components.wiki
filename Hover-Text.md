@@ -21,12 +21,3 @@ Name:           defaultText <br/>
 Type:           String <br/>
 Default:        "This is a secret message." <br/>
 Description:    A demonstration of the slot container for pop-up display <br/>
-
-### Events
-Name:           displayOrHide <br/>
-Description:    Emitted when the cursor on the main container <br/>
-Value:          mouseover event <br/>
-
-Name:           hoverreposition <br/>
-Description:    Emitted when the cursor is moving on the main container <br/>
-Value:          mousemove event <br/>
